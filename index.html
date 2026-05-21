@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Konrad Lutz - Montage & Reparaturservice</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo">KONRAD LUTZ</div>
+            <nav>
+                <a href="#startseite">Startseite</a>
+                <a href="#dienstleistungen">Dienstleistungen</a>
+                <a href="#uber-uns">Über uns</a>
+                <a href="#kontakt">Kontakt</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="startseite">
+        <canvas id="particles-canvas"></canvas>
+        <div class="hero-content">
+            <h1>Montage & Reparaturservice</h1>
+            <p>Professionelle Handwerksleistungen für Ihr Zuhause und Ihr Gewerbe</p>
+            <a href="#kontakt" class="cta-button">Jetzt Kontakt aufnehmen</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="dienstleistungen">
+        <h2 class="section-title">Unsere Dienstleistungen</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">🚪</div>
+                <h3>Fenster- & Türenmontage</h3>
+                <p>Professionelle Installation von hochwertigen Fenstern und Türen mit perfekter Abdichtung und Dämmung.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🏠</div>
+                <h3>Innenausbau</h3>
+                <p>Komplette Innenausstattung von Wänden, Decken und Raumgestaltung nach Ihren Wünschen.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🪵</div>
+                <h3>Bodenbeläge</h3>
+                <p>Verlegung von Parkett und Laminat in höchster Qualität für langlebige und schöne Böden.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🪜</div>
+                <h3>Treppenrenovierung</h3>
+                <p>Professionelle Erneuerung und Renovierung von Treppen mit modernen Materialien.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">☀️</div>
+                <h3>Terrassenüberdachung</h3>
+                <p>Stabile und witterungsbeständige Überdachungen für Ihre Terrasse mit modernem Design.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🔨</div>
+                <h3>Schreinerarbeiten</h3>
+                <p>Individuelle Anfertigung und Montage von maßgeschneiderten Schreinerarbeiten nach Maß.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about fade-in" id="uber-uns">
+        <div class="about-content">
+            <div class="about-text">
+                <h2>Über Konrad Lutz</h2>
+                <p>Mit jahrelanger Erfahrung im Handwerk biete ich zuverlässige und professionelle Dienstleistungen für Private und Gewerbetreibende.</p>
+                <p>Meine Stärke liegt in der Qualität der Arbeit, der Zuverlässigkeit und dem persönlichen Service. Jedes Projekt wird mit größter Sorgfalt und Attention to Detail umgesetzt.</p>
+                <p>Von der Planung bis zur Fertigstellung begleite ich Sie durch jeden Schritt und stelle sicher, dass Ihre Vorstellungen perfekt umgesetzt werden.</p>
+                <p><strong>Ihr Partner für hochwertige Handwerksleistungen!</strong></p>
+            </div>
+            <div class="about-image">
+                Handwerk mit Leidenschaft
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact fade-in" id="kontakt">
+        <h2 class="section-title">Kontaktieren Sie uns</h2>
+        <div class="contact-content">
+            <div class="contact-info">
+                <h3>Kontaktinformationen</h3>
+                
+                <div class="contact-item">
+                    <strong>Name</strong>
+                    <p>Konrad Lutz</p>
+                </div>
+
+                <div class="contact-item">
+                    <strong>Telefon</strong>
+                    <p><a href="tel:+49123456789">+49 (123) 456789</a></p>
+                </div>
+
+                <div class="contact-item">
+                    <strong>E-Mail</strong>
+                    <p><a href="mailto:kontakt@konrad-lutz.de">kontakt@konrad-lutz.de</a></p>
+                </div>
+
+                <div class="contact-item">
+                    <strong>Adresse</strong>
+                    <p>Musterstraße 123<br>12345 Musterstadt</p>
+                </div>
+
+                <div class="contact-item">
+                    <strong>Öffnungszeiten</strong>
+                    <p>Mo – Fr: 08:00 – 18:00 Uhr<br>Sa: Nach Vereinbarung<br>So: Geschlossen</p>
+                </div>
+            </div>
+
+            <div>
+                <form class="contact-form" onsubmit="handleSubmit(event)">
+                    <div class="form-group">
+                        <label for="name">Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-Mail *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Telefon</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Betreff *</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Nachricht *</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+
+                    <button type="submit" class="cta-button form-submit">Nachricht senden</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 Konrad Lutz - Montage & Reparaturservice. Alle Rechte vorbehalten.</p>
+            <p><a href="#">Impressum</a> | <a href="#">Datenschutz</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
