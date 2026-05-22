@@ -1,0 +1,29 @@
+{
+  "name": "konrad-lutz-website",
+  "version": "1.0.0",
+  "description": "Modern responsive website for Konrad Lutz - Montage & Reparaturservice",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "test": "echo \"No tests configured\" && exit 0"
+  },
+  "keywords": [
+    "handwerk",
+    "montage",
+    "reparatur",
+    "website",
+    "responsive",
+    "modern",
+    "interactive"
+  ],
+  "author": "Konrad Lutz",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dein-username/konrad-lutz-website"
+  },
+  "bugs": {
+    "url": "https://github.com/dein-username/konrad-lutz-website/issues"
+  },
+  "homepage": "https://github.com/dein-username/konrad-lutz-website"
+}

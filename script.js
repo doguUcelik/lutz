@@ -1,3 +1,32 @@
+// ==================== HAMBURGER MENU ====================
+function initHamburgerMenu() {
+    const hamburger = document.getElementById('hamburger');
+    const mobileNav = document.getElementById('mobile-nav');
+
+    if (!hamburger || !mobileNav) return;
+
+    hamburger.addEventListener('click', () => {
+        hamburger.classList.toggle('active');
+        mobileNav.classList.toggle('active');
+    });
+
+    // Schließe Menu beim Klick auf einen Link
+    mobileNav.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+            hamburger.classList.remove('active');
+            mobileNav.classList.remove('active');
+        });
+    });
+
+    // Schließe Menu beim Klick außerhalb
+    document.addEventListener('click', (e) => {
+        if (!e.target.closest('header')) {
+            hamburger.classList.remove('active');
+            mobileNav.classList.remove('active');
+        }
+    });
+}
+
 // ==================== PARTICLE SYSTEM ====================
 class Particle {
     constructor(canvas) {
@@ -153,6 +182,9 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 
 // ==================== INIT ====================
 document.addEventListener('DOMContentLoaded', () => {
+    // Hamburger Menu
+    initHamburgerMenu();
+
     // Initialisiere Particle System nur wenn Canvas vorhanden ist
     const canvas = document.getElementById('particles-canvas');
     if (canvas) {
